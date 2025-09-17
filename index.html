@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FormulaHub - Educational Mathematics Platform</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <i class="fas fa-calculator"></i>
+        <span>Learnova</span>
+      </div>
+      <div class="nav-menu">
+        <a href="index.html" class="nav-link active">Dashboard</a>
+        <a href="html/formula-library.html" class="nav-link">Formula Library</a>
+        <a href="html/profile.html" class="nav-link">Profile</a>
+        <div class="nav-user">
+          <i class="fas fa-user-circle"></i>
+          <span id="username">Guest</span>
+        </div>
+      </div>
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <main class="dashboard">
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1>Welcome to Learnova</h1>
+        <p>Your all-in-one study companion with tools, motivation, and smarter learning support.</p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">1000+</span>
+            <span class="stat-label">Formulas</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">50+</span>
+            <span class="stat-label">Topics</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">24/7</span>
+            <span class="stat-label">Study Support</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modules Section -->
+    <section class="modules-section">
+      <div class="section-header">
+        <h2>Learning Modules</h2>
+        <p>Choose a module to start your mathematical journey</p>
+      </div>
+
+      <div class="modules-grid">
+
+        <!-- Calculator -->
+        <div class="module-card" data-module="calculator">
+          <div class="module-icon"><i class="fas fa-calculator"></i></div>
+          <div class="module-content">
+            <h3>Learnova Calculator</h3>
+            <p>Powerful calculator with scientific functions, graphing capabilities, and history tracking</p>
+            <div class="module-features">
+              <span class="feature-tag">Scientific</span>
+              <span class="feature-tag">Graphing</span>
+              <span class="feature-tag">History</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('calculator')">Open Calculator</button>
+          </div>
+        </div>
+
+        <!-- Equation Solver -->
+        <div class="module-card" data-module="solver">
+          <div class="module-icon"><i class="fas fa-equals"></i></div>
+          <div class="module-content">
+            <h3>Learnova Equation Solver</h3>
+            <p>Solve complex equations with step-by-step solutions and detailed explanations</p>
+            <div class="module-features">
+              <span class="feature-tag">Step-by-step</span>
+              <span class="feature-tag">Multiple Types</span>
+              <span class="feature-tag">Solutions</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('solver')">Open Solver</button>
+          </div>
+        </div>
+
+        <!-- Helper -->
+        <div class="module-card" data-module="symbolab">
+          <div class="module-icon"><i class="fas fa-brain"></i></div>
+          <div class="module-content">
+            <h3>Learnova Helper</h3>
+            <p>Advanced symbolic mathematics with word-to-number conversion and detailed analysis</p>
+            <div class="module-features">
+              <span class="feature-tag">Word Numbers</span>
+              <span class="feature-tag">Symbolic</span>
+              <span class="feature-tag">Analysis</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('symbolab')">Open Helper</button>
+          </div>
+        </div>
+
+        <!-- Quiz Builder -->
+        <div class="module-card" data-module="quiz-builder">
+          <div class="module-icon"><i class="fas fa-question-circle"></i></div>
+          <div class="module-content">
+            <h3>Learnova Quiz Builder</h3>
+            <p>Create, save, and practice quizzes to test your knowledge.</p>
+            <div class="module-features">
+              <span class="feature-tag">Custom Quizzes</span>
+              <span class="feature-tag">Practice Mode</span>
+              <span class="feature-tag">Local Save</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('quiz-builder')">Open Quiz Builder</button>
+          </div>
+        </div>
+
+        <!-- Flashcards -->
+        <div class="module-card" data-module="flashcards">
+          <div class="module-icon"><i class="fas fa-clone"></i></div>
+          <div class="module-content">
+            <h3>Learnova Flashcards</h3>
+            <p>Memorize better with interactive flip flashcards.</p>
+            <div class="module-features">
+              <span class="feature-tag">Flip Cards</span>
+              <span class="feature-tag">Save Sets</span>
+              <span class="feature-tag">Quick Review</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('flashcards')">Open Flashcards</button>
+          </div>
+        </div>
+
+        <!-- Pomodoro -->
+        <div class="module-card" data-module="pomodoro">
+          <div class="module-icon"><i class="fas fa-hourglass-half"></i></div>
+          <div class="module-content">
+            <h3>Learnova Pomodoro Timer</h3>
+            <p>Boost productivity with focused study sessions.</p>
+            <div class="module-features">
+              <span class="feature-tag">25 Min Timer</span>
+              <span class="feature-tag">Session Tracker</span>
+              <span class="feature-tag">Breaks</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('pomodoro')">Open Pomodoro</button>
+          </div>
+        </div>
+
+        <!-- Study Schedule -->
+        <div class="module-card" data-module="study-schedule">
+          <div class="module-icon"><i class="fas fa-calendar-alt"></i></div>
+          <div class="module-content">
+            <h3>Learnova Study Schedule</h3>
+            <p>Organize your week with tasks and reminders.</p>
+            <div class="module-features">
+              <span class="feature-tag">Weekly View</span>
+              <span class="feature-tag">Task Manager</span>
+              <span class="feature-tag">Save Plan</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('study-schedule')">Open Schedule</button>
+          </div>
+        </div>
+
+        <!-- Dictionary -->
+        <div class="module-card" data-module="dictionary">
+          <div class="module-icon"><i class="fas fa-book"></i></div>
+          <div class="module-content">
+            <h3>Learnova Dictionary</h3>
+            <p>Search words with definitions, synonyms, and examples.</p>
+            <div class="module-features">
+              <span class="feature-tag">Definitions</span>
+              <span class="feature-tag">Synonyms</span>
+              <span class="feature-tag">Examples</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('dictionary')">Open Dictionary</button>
+          </div>
+        </div>
+
+        <!-- Charts -->
+        <div class="module-card" data-module="charts">
+          <div class="module-icon"><i class="fas fa-chart-bar"></i></div>
+          <div class="module-content">
+            <h3>Learnova Charts</h3>
+            <p>Visualize your study progress with graphs.</p>
+            <div class="module-features">
+              <span class="feature-tag">Bar Chart</span>
+              <span class="feature-tag">Line Chart</span>
+              <span class="feature-tag">Progress</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('charts')">Open Charts</button>
+          </div>
+        </div>
+
+        <!-- Import/Export -->
+        <div class="module-card" data-module="import-export">
+          <div class="module-icon"><i class="fas fa-file-import"></i></div>
+          <div class="module-content">
+            <h3>Learnova Import / Export</h3>
+            <p>Backup or restore your study data in JSON format.</p>
+            <div class="module-features">
+              <span class="feature-tag">Export Data</span>
+              <span class="feature-tag">Import JSON</span>
+              <span class="feature-tag">Data Safety</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('import-export')">Open Import/Export</button>
+          </div>
+        </div>
+
+        <!-- Planner -->
+        <div class="module-card" data-module="planner">
+          <div class="module-icon"><i class="fas fa-calendar-alt"></i></div>
+          <div class="module-content">
+            <h3>Learnova Study Planner</h3>
+            <p>Organize your courses, set daily goals, and track your learning progress across all subjects.</p>
+            <div class="module-features">
+              <span class="feature-tag">Scheduling</span>
+              <span class="feature-tag">Goals</span>
+              <span class="feature-tag">Progress</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('planner')">Open Planner</button>
+          </div>
+        </div>
+
+        <!-- Motivation -->
+        <div class="module-card" data-module="motivation">
+          <div class="module-icon"><i class="fas fa-lightbulb"></i></div>
+          <div class="module-content">
+            <h3>Learnova Motivation</h3>
+            <p>Boost your study journey with daily quotes and inspiration.</p>
+            <div class="module-features">
+              <span class="feature-tag">Daily Quotes</span>
+              <span class="feature-tag">Positive Mindset</span>
+              <span class="feature-tag">Focus Boost</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('ai')">Open Motivation</button>
+          </div>
+        </div>
+
+        <!-- Formula Library -->
+        <div class="module-card" data-module="formula-library">
+          <div class="module-icon"><i class="fas fa-book"></i></div>
+          <div class="module-content">
+            <h3>Learnova Formula Library</h3>
+            <p>Comprehensive collection of mathematical formulas with search and categorization</p>
+            <div class="module-features">
+              <span class="feature-tag">1000+ Formulas</span>
+              <span class="feature-tag">Search</span>
+              <span class="feature-tag">Categories</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('formula-library')">Browse Library</button>
+          </div>
+        </div>
+
+        <!-- Graphing -->
+        <div class="module-card" data-module="graphing">
+          <div class="module-icon"><i class="fas fa-chart-line"></i></div>
+          <div class="module-content">
+            <h3>Learnova Function Graphing</h3>
+            <p>Visualize mathematical functions with interactive graphs and analysis tools</p>
+            <div class="module-features">
+              <span class="feature-tag">Interactive</span>
+              <span class="feature-tag">Multiple Functions</span>
+              <span class="feature-tag">Analysis</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('graphing')">Create Graphs</button>
+          </div>
+        </div>
+
+ 
+<!-- Periodic Table -->
+<div class="module-card" data-module="periodic-table">
+  <div class="module-icon"><i class="fas fa-table"></i></div>
+  <div class="module-content">
+    <h3>Interactive Periodic Table</h3>
+    <p>View detailed information about each element, including atomic number, mass, and classification.</p>
+    <div class="module-features">
+      <span class="feature-tag">Interactive</span>
+      <span class="feature-tag">Detailed</span>
+      <span class="feature-tag">Educational</span>
+    </div>
+  </div>
+  <div class="module-action">
+    <button class="btn-primary" onclick="navigateToModule('periodic')">Open Periodic Table</button>
+  </div>
+</div>
+
+        <!-- Admin Panel -->
+        <div class="module-card admin-only" data-module="admin" style="display: none;">
+          <div class="module-icon"><i class="fas fa-cog"></i></div>
+          <div class="module-content">
+            <h3>Learnova Admin Dashboard</h3>
+            <p>Manage users, formulas, and platform settings</p>
+            <div class="module-features">
+              <span class="feature-tag">User Management</span>
+              <span class="feature-tag">Analytics</span>
+              <span class="feature-tag">Settings</span>
+            </div>
+          </div>
+          <div class="module-action">
+            <button class="btn-primary" onclick="navigateToModule('admin')">Admin Panel</button>
+          </div>
+        </div>
+
+      </div> <!-- End modules-grid -->
+    </section>
+  </main>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Login to Learnova</h2>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" required>
+        </div>
+        <button type="submit" class="btn-primary">Login</button>
+        <p class="modal-footer">
+          Don't have an account? <a href="#" onclick="showRegisterModal()">Register here</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Register Modal -->
+  <div id="registerModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Register for Learnova</h2>
+      <form id="registerForm">
+        <div class="form-group">
+          <label for="fullName">Full Name:</label>
+          <input type="text" id="fullName" name="fullName" required>
+        </div>
+        <div class="form-group">
+          <label for="regEmail">Email:</label>
+          <input type="email" id="regEmail" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="regPassword">Password:</label>
+          <input type="password" id="regPassword" name="password" required>
+        </div>
+        <button type="submit" class="btn-primary">Register</button>
+        <p class="modal-footer">
+          Already have an account? <a href="#" onclick="showLoginModal()">Login here</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
